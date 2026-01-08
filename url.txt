@@ -1,0 +1,3 @@
+deployment (source:https://huggingface.co/spaces/ghozieikhsanf/Deploy_nba_draft_picks)
+dataset (source:https://drive.google.com/file/d/1GYlEOcKzgSjzkJbTGqA6MUCO45vCGWr8/view?usp=sharing)
+model xgb (source:https://drive.google.com/file/d/1wXYmNL3_3gjzX7IRFNiDeEXyspkUgZa0/view?usp=sharing)
